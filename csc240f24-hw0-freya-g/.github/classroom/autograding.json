@@ -1,0 +1,22 @@
+{
+  "tests": [
+    {
+      "name": "Hello",
+      "setup": "javac HomeworkZero.java",
+      "run": "java HomeworkZero",
+      "input": "",
+      "output": "Hello, GitHub!",
+      "comparison": "included",
+      "timeout": 10
+    },
+    {
+      "name": "Test 2",
+      "setup": "javac Pass.java",
+      "run": "java Pass",
+      "input": "",
+      "output": "passes",
+      "comparison": "included",
+      "timeout": 10
+    }
+  ]
+}

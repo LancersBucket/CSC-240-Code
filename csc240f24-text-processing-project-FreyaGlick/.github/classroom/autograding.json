@@ -1,0 +1,13 @@
+{
+  "tests": [
+    {
+      "name": "First Test",
+      "setup": "echo compile step javac SomeTextProcessor.java",
+      "run": "echo run step java SomeTextProcessor",
+      "input": "",
+      "output": "Change this to the output you want your text processor to display for this test.",
+      "comparison": "included",
+      "timeout": 10
+    }
+  ]
+}

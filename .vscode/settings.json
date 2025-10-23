@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": [
+        ".",
+        "csc240f24-hw1-FreyaGlick"
+    ],
+    "java.project.referencedLibraries": [],
+    "java.debug.settings.onBuildFailureProceed": true
+}

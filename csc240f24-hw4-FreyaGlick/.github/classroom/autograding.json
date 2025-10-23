@@ -1,0 +1,58 @@
+{
+  "tests": [
+    {
+      "name": "Test DataRow part 1",
+      "setup": "javac DataRowTester.java",
+      "run": "java DataRowTester",
+      "input": "",
+      "output": "Data Row Test 1: Passes",
+      "comparison": "includes",
+      "timeout": 1
+    },
+    {
+      "name": "Test DataRow part 2",
+      "setup": "javac DataRowTester2.java",
+      "run": "java DataRowTester2",
+      "input": "",
+      "output": "Data Row Test 2: Passes",
+      "comparison": "includes",
+      "timeout": 1
+    },
+    {
+      "name": "Test DataSet part 1",
+      "setup": "javac DataSetTester.java",
+      "run": "java DataSetTester",
+      "input": "",
+      "output": "Data Set Test 1: Passes",
+      "comparison": "includes",
+      "timeout": 1
+    },
+    {
+      "name": "Test DataSet part 2",
+      "setup": "javac DataSetTester2.java",
+      "run": "java DataSetTester2",
+      "input": "",
+      "output": "Data Set Test 2: Passes",
+      "comparison": "includes",
+      "timeout": 1
+    },
+    {
+      "name": "TestLinearModel simpleTest.csv",
+      "setup": "javac TestLinearModel.java",
+      "run": "java TestLinearModel",
+      "input": "simpleTest.csv",
+      "output": "",
+      "comparison": "regex",
+      "timeout": 1
+    },
+    {
+      "name": "testLinearModel winequality-red.csv",
+      "setup": "javac TestLinearModel.java",
+      "run": "java TestLinearModel",
+      "input": "winequality-red.csv",
+      "output": "",
+      "comparison": "regex",
+      "timeout": 1
+    }
+  ]
+}

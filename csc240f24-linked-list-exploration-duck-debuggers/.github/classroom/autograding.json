@@ -1,0 +1,13 @@
+{
+  "tests": [
+    {
+      "name": "LinkedList Project",
+      "setup": "javac LinkedListTests.java",
+      "run": "java LinkedListTests",
+      "input": "",
+      "output": "All tests passed!",
+      "comparison": "included",
+      "timeout": 10
+    }
+  ]
+}
